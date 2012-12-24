@@ -9,7 +9,7 @@ Shadow relies on the following tools and libraries to function properly. Version
 * xz-utils
 * python (= 2.7)
 * cmake (>= 2.8)
-* glib (>= 2.28.8)
+* glib (>= 2.32.0)
 * automake (scallion plug-in only)
 * autoconf (scallion plug-in only)
 * libtidy (scallion and browser plug-ins only)
