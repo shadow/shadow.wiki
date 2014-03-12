@@ -14,7 +14,6 @@ Shadow relies on the following tools and libraries to function properly. Version
 * automake (scallion plug-in only)
 * autoconf (scallion plug-in only)
 * zlib (scallion plug-in only)
-* libtidy (browser plug-in only)
 
 **Recommended**:
 * htop
@@ -27,16 +26,16 @@ Shadow relies on the following tools and libraries to function properly. Version
 
 To install these using the Fedora package manager, try something like:
 ```bash
-sudo yum install -y gcc xz make automake autoconf cmake zlib zlib-devel libtidy libtidy-devel glib2 glib2-devel python htop screen dstat numpy scipy python-matplotlib pdftk libxml2-devel libxslt-devel
+sudo yum install -y gcc xz make automake autoconf cmake zlib zlib-devel glib2 glib2-devel python htop screen dstat numpy scipy python-matplotlib pdftk libxml2-devel libxslt-devel
 ```
 On Ubuntu, try:
 ```bash
-sudo apt-get -y install gcc xz-utils make automake autoconf cmake zlib1g-dev zlib1g-dev tidy libtidy-dev libglib2.0 libglib2.0-dev dstat pdftk python2.7 python-matplotlib python-numpy python-scipy htop screen libxml2-dev libxslt-dev
+sudo apt-get -y install gcc xz-utils make automake autoconf cmake zlib1g-dev zlib1g-dev libglib2.0 libglib2.0-dev dstat pdftk python2.7 python-matplotlib python-numpy python-scipy htop screen libxml2-dev libxslt-dev
 ```
 
 You'll also need to manually build and install **clang/llvm** from source because for some reason the OS packages do not include the shared CMake module files Shadow requires. (Bug reports have been filed for [Fedora](https://bugzilla.redhat.com/show_bug.cgi?id=914713) and [Debian](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=701153))  
 
-Replace 'username' with your username and 'N' with the number of threads for a parallel build:
+Replace 'N' with the number of threads for a parallel build:
 
 ```bash
 wget http://www.llvm.org/releases/3.2/llvm-3.2.src.tar.gz
