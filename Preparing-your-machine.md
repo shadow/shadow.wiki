@@ -88,7 +88,7 @@ If you prefer to install **openssl** and **libevent** manually instead of using 
 **Important notes:**  
 + The two most useful build options are `-g` or `--debug` to build Shadow with debugging symbols, and `--tor-prefix` to build Scallion with your local custom Tor distribution (instead of downloading one from torproject.org). 
 
-+ If you installed any dependencies somewhere other than `~/.shadow`, you should use the `--include`, `--library`, `--openssl-prefix` and `--libevent-prefix` flags, and if you want to install Shadow somewhere besides `~/.shadow`, you should use the `--prefix` flag.
++ If you installed any dependencies somewhere other than `~/.shadow`, you should use the `--include`, `--library`, `--openssl-prefix` and `--libevent-prefix` flags, and if you want to install Shadow somewhere besides `~/.shadow`, you should use the `--prefix` flag for both dependencies and build command.
 
 + It will probably be useful to add `~/.shadow/bin` (or `your/prefix/bin`) to your `PATH` following installation.
 
