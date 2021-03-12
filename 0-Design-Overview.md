@@ -1,1 +1,1 @@
-Moved to https://github.com/shadow/shadow/blob/master/docs/0-Design-Overview.md
+Moved to https://github.com/shadow/shadow/blob/main/docs/0-Design-Overview.md
