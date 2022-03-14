@@ -1,1 +1,1 @@
-Moved to https://github.com/shadow/shadow/blob/main/docs/1-Installation-and-Setup.md
+Moved to https://shadow.github.io/docs/guide/supported_platforms.html
